@@ -1,0 +1,39 @@
+{
+  "projects": [
+    {
+      "name": "Customer Portal Refresh",
+      "owner": "Mona Patel",
+      "status": "Active",
+      "recentActivity": "Completed the account settings flow and started accessibility review.",
+      "priority": "High"
+    },
+    {
+      "name": "Analytics Pipeline",
+      "owner": "Jordan Lee",
+      "status": "At Risk",
+      "recentActivity": "Data warehouse migration is waiting on the updated source schema.",
+      "priority": "Critical"
+    },
+    {
+      "name": "Mobile Onboarding",
+      "owner": "Priya Singh",
+      "status": "In Progress",
+      "recentActivity": "Usability testing wrapped up; the team is addressing two navigation findings.",
+      "priority": "Medium"
+    },
+    {
+      "name": "Design System",
+      "owner": "Alex Chen",
+      "status": "Complete",
+      "recentActivity": "Core component library was published with updated usage guidance.",
+      "priority": "Low"
+    },
+    {
+      "name": "Partner API",
+      "owner": "Sam Rivera",
+      "status": "Blocked",
+      "recentActivity": "Integration testing is paused until partner credentials are provisioned.",
+      "priority": "High"
+    }
+  ]
+}
